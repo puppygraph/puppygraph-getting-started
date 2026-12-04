@@ -73,7 +73,7 @@ docker run -it \
   -w /spark-container \
   --env-file .env \
   --user root \
-  apache/spark:3.5.1 \
+  apache/spark:3.5.10 \
   /bin/bash
 ```
 
