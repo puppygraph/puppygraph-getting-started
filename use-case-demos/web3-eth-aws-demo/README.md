@@ -128,9 +128,6 @@ docker run \
        localhost:8081/schema
      ```
 
-> [!NOTE]
-> When uploading the schema, wait until the Cluster panel shows the cluster is up. Uploading too early fails with `replicationNum 1 exceeds the number of available compute nodes (0)`.
-
 ## Querying the Graph
 
 Navigate to the Query panel on the left side. The Graph Query tab offers an interactive environment for querying the graph using Gremlin and Cypher. After each query, remember to clear the graph panel before executing the next query. You can do this by clicking the **Clear Canvas** button in the top-right corner.
