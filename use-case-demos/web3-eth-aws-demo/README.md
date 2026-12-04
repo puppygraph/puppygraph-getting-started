@@ -109,6 +109,9 @@ docker run \
   puppygraph/puppygraph:latest
 ```
 
+> [!NOTE]
+> This demo uses the latest publicly available PuppyGraph image. We recommend always pulling the latest PuppyGraph image to get the most recent security fixes.
+
 ## Modeling the Graph
 1. Log into the PuppyGraph Web UI at http://localhost:8081 with the following credentials:
    - Username: `puppygraph`
