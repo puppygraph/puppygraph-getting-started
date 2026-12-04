@@ -73,7 +73,7 @@ docker run -it \
   -w /spark-container \
   --env-file .env \
   --user root \
-  apache/spark:3.5.1 \
+  apache/spark:3.5.10 \
   /bin/bash
 ```
 
@@ -109,6 +109,9 @@ docker run \
   puppygraph/puppygraph:latest
 ```
 
+> [!NOTE]
+> This demo uses the latest publicly available PuppyGraph image. We recommend always pulling the latest PuppyGraph image to get the most recent security fixes.
+
 ## Modeling the Graph
 1. Log into the PuppyGraph Web UI at http://localhost:8081 with the following credentials:
    - Username: `puppygraph`
@@ -124,9 +127,6 @@ docker run \
        --user "puppygraph:$PUPPYGRAPH_PASSWORD" \
        localhost:8081/schema
      ```
-
-> [!NOTE]
-> When uploading the schema, wait until the Cluster panel shows the cluster is up. Uploading too early fails with `replicationNum 1 exceeds the number of available compute nodes (0)`.
 
 ## Querying the Graph
 
