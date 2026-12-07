@@ -80,7 +80,7 @@ services:
     environment:
       - PUPPYGRAPH_USERNAME=puppygraph
       - PUPPYGRAPH_PASSWORD=puppygraph123
-      - DATAACCESS_DATA_CACHE_STRATEGY=never
+      - DATA_CACHE_STRATEGY=never
     ports:
       - "8081:8081"
       - "8182:8182"

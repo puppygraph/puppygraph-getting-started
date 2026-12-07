@@ -100,7 +100,7 @@ SELECT count(*) FROM account;
 Run the following command to launch the PuppyGraph container. 
 
 ```bash
-docker run -p 8081:8081 -p 8182:8182 -p 7687:7687 -e DATAACCESS_DATA_CACHE_STRATEGY=adaptive -d --name puppy --rm --pull=always puppygraph/puppygraph:latest
+docker run -p 8081:8081 -p 8182:8182 -p 7687:7687 -e DATA_CACHE_STRATEGY=adaptive -d --name puppy --rm --pull=always puppygraph/puppygraph:latest
 ```
 
 Open your browser and navigate to localhost:8081 (or your instance's URL) to access the PuppyGraph login screen. Log into the PuppyGraph Web UI with the following credentials:
