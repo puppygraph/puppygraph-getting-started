@@ -566,11 +566,11 @@ kafka-console-producer.sh --broker-list localhost:9092 --topic kafka-PersonOwnAc
 1. Start Puppygraph Container
 ```bash
 docker run -p 8081:8081 -p 8182:8182 -p 7687:7687 \
--e DATAACCESS_DATA_CACHE_STRATEGY=adaptive \
+-e DATA_CACHE_STRATEGY=adaptive \
 -e SNOW_USER=<your_snow_username> \
 -e SNOW_PWD=<your_snow_password> \
 -e SNOW_ACCOUNT_ID=<your_account_id> \
---name puppy --rm -itd puppygraph/puppygraph:stable
+--name puppy --rm -itd puppygraph/puppygraph:latest
 ```
 2. Log into the PuppyGraph Web UI at http://localhost:8081 with the following credentials:
 - Username: `puppygraph`

@@ -6,7 +6,7 @@ services:
     environment:
       - PUPPYGRAPH_USERNAME=puppygraph
       - PUPPYGRAPH_PASSWORD=puppygraph123
-      - DATAACCESS_DATA_CACHE_STRATEGY=adaptive
+      - DATA_CACHE_STRATEGY=adaptive
     networks:
       postgres_net:
     ports:

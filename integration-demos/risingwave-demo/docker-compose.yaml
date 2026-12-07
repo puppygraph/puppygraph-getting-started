@@ -30,13 +30,13 @@ services:
       - risingwave_net
 
   puppygraph:
-    image: puppygraph/puppygraph:stable
+    image: puppygraph/puppygraph:latest
     pull_policy: always
     container_name: puppygraph
     environment:
       - PUPPYGRAPH_USERNAME=puppygraph
       - PUPPYGRAPH_PASSWORD=puppygraph123
-      - DATAACCESS_DATA_CACHE_STRATEGY=adaptive
+      - DATA_CACHE_STRATEGY=adaptive
     ports:
       - "8081:8081"
       - "8182:8182"
