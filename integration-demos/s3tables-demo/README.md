@@ -65,6 +65,8 @@ INSERT INTO knows VALUES
 ('e8', 'v1', 'v4', 1.0);
 ```
 
+To replicate a database into S3 Tables instead of inserting rows by hand, [OLake Go](https://olake.io/olake-go/) commits Iceberg tables to an S3 table bucket, using change data capture (CDC) where the source has it. See [Amazon S3 Tables Iceberg catalog with OLake Go](https://olake.io/docs/integrations/catalogs/s3tables/).
+
 ## Connecting to PuppyGraph
 
 ### Start PuppyGraph
