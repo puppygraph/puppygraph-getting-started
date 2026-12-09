@@ -12,6 +12,10 @@ Account → Identity → Session → Event → Resource
 The sample preparation follows JSON → Parquet → Iceberg. AIStor stores the
 Iceberg tables and provides its native catalog. PuppyGraph queries those tables
 directly. Existing Iceberg tables can be connected without sample preparation.
+To keep the Iceberg tables in AIStor in sync with an operational database,
+[OLake Go](https://olake.io/olake-go/) can replicate Postgres into AIStor Tables
+with change data capture (CDC); see
+[Postgres to MinIO AIStor](https://olake.io/docs/integrations/postgres-to-aistor/).
 
 ## Prerequisites
 

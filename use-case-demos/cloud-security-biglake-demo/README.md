@@ -91,6 +91,8 @@ env $(cat .env | xargs) python data.py
 
 This creates the `security_demo` namespace and uploads tables as Google Cloud Lakehouse Iceberg tables.
 
+To replicate a database into Google Cloud Lakehouse Iceberg tables instead, [OLake Go](https://olake.io/olake-go/) writes the data files to Google Cloud Storage and commits each table to the catalog, using change data capture (CDC) where the source has it. See [BigLake Iceberg catalog with OLake Go](https://olake.io/docs/integrations/catalogs/biglake/).
+
 ## Deploying PuppyGraph
 
 **On a GCP VM with an attached service account**, start PuppyGraph without mounting a key file:
